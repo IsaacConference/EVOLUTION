@@ -1,233 +1,199 @@
 
-/* Réglages généraux */
+/* =========================
+   CONFIGURATION GÉNÉRALE
+========================= */
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+html {
     scroll-behavior: smooth;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background: #f8fafc;
-    color: #1e293b;
-    line-height: 1.6;
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+    background: #070b1a;
+    color: white;
+    overflow-x: hidden;
 }
 
-/* Navigation */
-header {
-    background: white;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
-    position: sticky;
-    top: 0;
-    z-index: 100;
-}
+/* =========================
+   SECTION ACCUEIL
+========================= */
 
-.navbar {
-    max-width: 1100px;
-    margin: auto;
-    padding: 20px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.logo {
-    font-size: 28px;
-    font-weight: bold;
-    color: #2563eb;
-}
-
-.logo span {
-    color: #f59e0b;
-}
-
-.nav-links {
-    display: flex;
-    gap: 25px;
-    list-style: none;
-}
-
-.nav-links a {
-    text-decoration: none;
-    color: #334155;
-    font-weight: bold;
-    transition: 0.3s;
-}
-
-.nav-links a:hover {
-    color: #2563eb;
-}
-
-/* Section principale */
 .hero {
-    min-height: 85vh;
+    min-height: 100vh;
     display: flex;
-    align-items: center;
     justify-content: center;
+    align-items: center;
     text-align: center;
-    padding: 60px 20px;
-    background: linear-gradient(135deg, #dbeafe, #eff6ff);
+    padding: 30px 20px;
+    position: relative;
+    overflow: hidden;
+
+    background:
+        radial-gradient(circle at 20% 20%, #153b80 0%, transparent 35%),
+        radial-gradient(circle at 80% 80%, #34156b 0%, transparent 35%),
+        linear-gradient(135deg, #070b1a, #101b38, #080d20);
 }
+
+/* Lumières décoratives */
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    background: #2563eb;
+    filter: blur(150px);
+    opacity: 0.25;
+    top: 5%;
+    left: 5%;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    background: #9333ea;
+    filter: blur(150px);
+    opacity: 0.2;
+    bottom: 5%;
+    right: 5%;
+}
+
+/* =========================
+   CONTENU PRINCIPAL
+========================= */
 
 .hero-content {
-    max-width: 750px;
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+    animation: apparition 1.2s ease;
 }
+
+/* Petit texte */
 
 .welcome {
-    color: #2563eb;
-    font-weight: bold;
-    letter-spacing: 3px;
-    margin-bottom: 15px;
+    display: inline-block;
+    color: #60a5fa;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+    padding: 12px 22px;
+    border: 1px solid rgba(96, 165, 250, 0.3);
+    border-radius: 50px;
+    background: rgba(37, 99, 235, 0.1);
 }
 
+/* Grand titre */
+
 .hero h1 {
-    font-size: 48px;
-    margin-bottom: 10px;
+    font-size: clamp(38px, 7vw, 75px);
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 20px;
+    color: white;
 }
 
 .hero h1 span {
-    color: #2563eb;
+    background: linear-gradient(90deg, #60a5fa, #a78bfa, #38bdf8);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
 }
+
+/* Sous-titre */
 
 .hero h2 {
-    color: #64748b;
-    margin-bottom: 20px;
+    font-size: clamp(20px, 4vw, 32px);
+    color: #cbd5e1;
+    font-weight: 500;
+    margin-bottom: 25px;
 }
+
+/* Description */
 
 .description {
+    max-width: 650px;
+    margin: 0 auto 40px;
+    color: #aab7d0;
     font-size: 18px;
-    margin-bottom: 30px;
-    color: #475569;
+    line-height: 1.9;
 }
 
-/* Boutons */
+/* =========================
+   BOUTON
+========================= */
+
 .btn {
     display: inline-block;
-    background: #2563eb;
-    color: white;
     text-decoration: none;
-    padding: 14px 28px;
-    border-radius: 8px;
-    font-weight: bold;
-    transition: 0.3s;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 17px 38px;
+    border-radius: 50px;
+
+    background: linear-gradient(90deg, #2563eb, #7c3aed);
+
+    box-shadow: 0 8px 30px rgba(37, 99, 235, 0.35);
+
+    transition: all 0.4s ease;
 }
 
 .btn:hover {
-    background: #1d4ed8;
-    transform: translateY(-3px);
+    transform: translateY(-6px);
+    box-shadow: 0 15px 40px rgba(96, 165, 250, 0.5);
+    background: linear-gradient(90deg, #3b82f6, #9333ea);
 }
 
-/* Sections */
-.about,
-.skills,
-.contact {
-    padding: 80px 20px;
-    text-align: center;
-}
+/* =========================
+   ANIMATION
+========================= */
 
-.about h2,
-.skills h2,
-.contact h2 {
-    font-size: 32px;
-    color: #2563eb;
-    margin-bottom: 25px;
-}
-
-.about p {
-    max-width: 700px;
-    margin: auto;
-    font-size: 18px;
-    color: #475569;
-}
-
-/* Compétences */
-.skills {
-    background: #eff6ff;
-}
-
-.skills-container {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 25px;
-    max-width: 1000px;
-    margin: auto;
-}
-
-.skill-card {
-    background: white;
-    padding: 30px;
-    width: 280px;
-    border-radius: 15px;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
-    transition: 0.3s;
-}
-
-.skill-card:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 10px 25px rgba(37,99,235,0.15);
-}
-
-.skill-card h3 {
-    color: #2563eb;
-    margin-bottom: 12px;
-}
-
-/* Contact */
-.contact p {
-    margin-bottom: 25px;
-}
-
-/* Pied de page */
-footer {
-    background: #0f172a;
-    color: white;
-    text-align: center;
-    padding: 25px;
-}
-
-footer p {
-    margin: 5px;
-}
-
-/* Téléphones et tablettes */
-@media (max-width: 650px) {
-
-    .navbar {
-        flex-direction: column;
-        gap: 15px;
+@keyframes apparition {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
     }
 
-    .nav-links {
-        gap: 12px;
-        flex-wrap: wrap;
-        justify-content: center;
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================
+   RESPONSIVE MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .hero {
+        min-height: 100vh;
+        padding: 25px 18px;
     }
 
-    .nav-links a {
-        font-size: 14px;
-    }
-
-    .hero h1 {
-        font-size: 34px;
-    }
-
-    .hero h2 {
-        font-size: 21px;
+    .welcome {
+        font-size: 10px;
+        letter-spacing: 3px;
+        padding: 10px 16px;
     }
 
     .description {
-        font-size: 16px;
+        font-size: 15px;
+        line-height: 1.8;
     }
 
-    .skills-container {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .skill-card {
-        width: 100%;
-        max-width: 320px;
+    .btn {
+        padding: 15px 25px;
+        font-size: 14px;
     }
 }

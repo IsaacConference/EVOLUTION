@@ -93,17 +93,44 @@
     </section>
 
     <!-- Contact -->
-    <section class="contact" id="contact">
+   
+<section class="contact" id="contact">
 
-        <h2>Me contacter</h2>
+    <h2>Contactez-moi</h2>
 
-        <p>Merci d'avoir visité mon site web !</p>
+    <p>Vous avez une question ou un projet ? Écrivez-moi !</p>
 
-        <a href="mailto:tonemail@example.com" class="btn">
-            Envoyer un email
-        </a>
+    <form action="https://formspree.io/f/TON_ID"
+          method="POST">
 
-    </section>
+        <input
+            type="text"
+            name="nom"
+            placeholder="Votre nom"
+            required
+        >
+
+        <input
+            type="email"
+            name="email"
+            placeholder="Votre adresse email"
+            required
+        >
+
+        <textarea
+            name="message"
+            placeholder="Écrivez votre message..."
+            required
+        ></textarea>
+
+        <button type="submit">
+            Envoyer mon message
+        </button>
+
+    </form>
+
+</section>
+
 
     <!-- Footer -->
     <footer>

@@ -129,7 +129,7 @@ body {
 }
 
 /* =========================
-   BOUTON
+   BOUTON PRINCIPAL
 ========================= */
 
 .btn {
@@ -152,6 +152,99 @@ body {
     transform: translateY(-6px);
     box-shadow: 0 15px 40px rgba(96, 165, 250, 0.5);
     background: linear-gradient(90deg, #3b82f6, #9333ea);
+}
+
+/* =========================
+   SECTION CONTACT
+========================= */
+
+.contact {
+    padding: 90px 20px;
+    text-align: center;
+    background:
+        radial-gradient(circle at 50% 100%, #172554 0%, transparent 45%),
+        #070b1a;
+}
+
+.contact h2 {
+    font-size: clamp(30px, 5vw, 42px);
+    color: white;
+    margin-bottom: 15px;
+}
+
+.contact p {
+    color: #aab7d0;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+/* Formulaire */
+
+.contact form {
+    max-width: 550px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding: 30px;
+    background: rgba(16, 27, 56, 0.75);
+    border: 1px solid rgba(96, 165, 250, 0.2);
+    border-radius: 18px;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.3);
+}
+
+/* Champs de saisie */
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    background: #101b38;
+    color: white;
+    font-size: 16px;
+    font-family: inherit;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.contact input::placeholder,
+.contact textarea::placeholder {
+    color: #94a3b8;
+}
+
+.contact textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+/* Effet au clic */
+
+.contact input:focus,
+.contact textarea:focus {
+    border-color: #60a5fa;
+    box-shadow: 0 0 15px rgba(37, 99, 235, 0.2);
+}
+
+/* Bouton d'envoi */
+
+.contact button {
+    padding: 16px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #2563eb, #7c3aed);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 8px 25px rgba(37, 99, 235, 0.25);
+}
+
+.contact button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(96, 165, 250, 0.35);
 }
 
 /* =========================
@@ -194,6 +287,19 @@ body {
 
     .btn {
         padding: 15px 25px;
+        font-size: 14px;
+    }
+
+    .contact {
+        padding: 60px 15px;
+    }
+
+    .contact form {
+        padding: 20px;
+    }
+
+    .contact input,
+    .contact textarea {
         font-size: 14px;
     }
 }

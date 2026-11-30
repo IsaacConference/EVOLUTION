@@ -303,3 +303,33 @@ body {
         font-size: 14px;
     }
 }
+/* Section compétences */
+.skills {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+/* Titre */
+.skills h2 {
+    margin-bottom: 40px;
+    font-size: 32px;
+}
+
+/* Centrer les cartes */
+.skills-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* Cartes */
+.skill-card {
+    width: 250px;
+    padding: 30px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}

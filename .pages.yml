@@ -1,0 +1,24 @@
+
+content:
+  - name: articles
+    label: Mes articles
+    type: collection
+    path: articles
+    filename: "{primary}.md"
+    view:
+      fields: [title, date]
+    fields:
+      - name: title
+        label: Titre de l'article
+        type: string
+        required: true
+      - name: date
+        label: Date de publication
+        type: date
+        required: true
+      - name: summary
+        label: Résumé
+        type: text
+      - name: body
+        label: Contenu de l'article
+        type: rich-text

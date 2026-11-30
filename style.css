@@ -1,319 +1,23 @@
-
-/* =========================
-   CONFIGURATION GÉNÉRALE
-========================= */
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: 'Poppins', 'Segoe UI', sans-serif;
-    background: #070b1a;
-    color: white;
-    overflow-x: hidden;
-}
-
-/* =========================
-   SECTION ACCUEIL
-========================= */
-
-.hero {
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    padding: 30px 20px;
-    position: relative;
-    overflow: hidden;
-
-    background:
-        radial-gradient(circle at 20% 20%, #153b80 0%, transparent 35%),
-        radial-gradient(circle at 80% 80%, #34156b 0%, transparent 35%),
-        linear-gradient(135deg, #070b1a, #101b38, #080d20);
-}
-
-/* Lumières décoratives */
-
-.hero::before {
-    content: "";
-    position: absolute;
-    width: 350px;
-    height: 350px;
-    background: #2563eb;
-    filter: blur(150px);
-    opacity: 0.25;
-    top: 5%;
-    left: 5%;
-}
-
-.hero::after {
-    content: "";
-    position: absolute;
-    width: 350px;
-    height: 350px;
-    background: #9333ea;
-    filter: blur(150px);
-    opacity: 0.2;
-    bottom: 5%;
-    right: 5%;
-}
-
-/* =========================
-   CONTENU PRINCIPAL
-========================= */
-
-.hero-content {
-    position: relative;
-    z-index: 2;
-    max-width: 850px;
-    animation: apparition 1.2s ease;
-}
-
-/* Petit texte */
-
-.welcome {
-    display: inline-block;
-    color: #60a5fa;
-    font-size: 13px;
-    font-weight: 700;
-    letter-spacing: 5px;
-    margin-bottom: 25px;
-    padding: 12px 22px;
-    border: 1px solid rgba(96, 165, 250, 0.3);
-    border-radius: 50px;
-    background: rgba(37, 99, 235, 0.1);
-}
-
-/* Grand titre */
-
-.hero h1 {
-    font-size: clamp(38px, 7vw, 75px);
-    font-weight: 800;
-    line-height: 1.15;
-    margin-bottom: 20px;
-    color: white;
-}
-
-.hero h1 span {
-    background: linear-gradient(90deg, #60a5fa, #a78bfa, #38bdf8);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-}
-
-/* Sous-titre */
-
-.hero h2 {
-    font-size: clamp(20px, 4vw, 32px);
-    color: #cbd5e1;
-    font-weight: 500;
-    margin-bottom: 25px;
-}
-
-/* Description */
-
-.description {
-    max-width: 650px;
-    margin: 0 auto 40px;
-    color: #aab7d0;
-    font-size: 18px;
-    line-height: 1.9;
-}
-
-/* =========================
-   BOUTON PRINCIPAL
-========================= */
-
-.btn {
-    display: inline-block;
-    text-decoration: none;
-    color: white;
-    font-size: 16px;
-    font-weight: 700;
-    padding: 17px 38px;
-    border-radius: 50px;
-
-    background: linear-gradient(90deg, #2563eb, #7c3aed);
-
-    box-shadow: 0 8px 30px rgba(37, 99, 235, 0.35);
-
-    transition: all 0.4s ease;
-}
-
-.btn:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 15px 40px rgba(96, 165, 250, 0.5);
-    background: linear-gradient(90deg, #3b82f6, #9333ea);
-}
-
-/* =========================
-   SECTION CONTACT
-========================= */
-
-.contact {
-    padding: 90px 20px;
-    text-align: center;
-    background:
-        radial-gradient(circle at 50% 100%, #172554 0%, transparent 45%),
-        #070b1a;
-}
-
-.contact h2 {
-    font-size: clamp(30px, 5vw, 42px);
-    color: white;
-    margin-bottom: 15px;
-}
-
-.contact p {
-    color: #aab7d0;
-    font-size: 17px;
-    margin-bottom: 30px;
-}
-
-/* Formulaire */
-
-.contact form {
-    max-width: 550px;
-    margin: 30px auto;
-    display: flex;
-    flex-direction: column;
-    gap: 18px;
-    padding: 30px;
-    background: rgba(16, 27, 56, 0.75);
-    border: 1px solid rgba(96, 165, 250, 0.2);
-    border-radius: 18px;
-    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.3);
-}
-
-/* Champs de saisie */
-
-.contact input,
-.contact textarea {
-    width: 100%;
-    padding: 16px;
-    border: 1px solid #334155;
-    border-radius: 10px;
-    background: #101b38;
-    color: white;
-    font-size: 16px;
-    font-family: inherit;
-    outline: none;
-    transition: 0.3s ease;
-}
-
-.contact input::placeholder,
-.contact textarea::placeholder {
-    color: #94a3b8;
-}
-
-.contact textarea {
-    min-height: 150px;
-    resize: vertical;
-}
-
-/* Effet au clic */
-
-.contact input:focus,
-.contact textarea:focus {
-    border-color: #60a5fa;
-    box-shadow: 0 0 15px rgba(37, 99, 235, 0.2);
-}
-
-/* Bouton d'envoi */
-
-.contact button {
-    padding: 16px;
-    border: none;
-    border-radius: 10px;
-    background: linear-gradient(90deg, #2563eb, #7c3aed);
-    color: white;
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: 0.3s ease;
-    box-shadow: 0 8px 25px rgba(37, 99, 235, 0.25);
-}
-
-.contact button:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 12px 30px rgba(96, 165, 250, 0.35);
-}
-
-/* =========================
-   ANIMATION
-========================= */
-
-@keyframes apparition {
-    from {
-        opacity: 0;
-        transform: translateY(40px);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
 /* =========================
    RESPONSIVE MOBILE
 ========================= */
 
-@media (max-width: 600px) {
 
-    .hero {
-        min-height: 100vh;
-        padding: 25px 18px;
-    }
+/* =========================
+   SECTION COMPÉTENCES
+========================= */
 
-    .welcome {
-        font-size: 10px;
-        letter-spacing: 3px;
-        padding: 10px 16px;
-    }
-
-    .description {
-        font-size: 15px;
-        line-height: 1.8;
-    }
-
-    .btn {
-        padding: 15px 25px;
-        font-size: 14px;
-    }
-
-    .contact {
-        padding: 60px 15px;
-    }
-
-    .contact form {
-        padding: 20px;
-    }
-
-    .contact input,
-    .contact textarea {
-        font-size: 14px;
-    }
-}
-/* Section compétences */
 .skills {
     text-align: center;
     padding: 80px 20px;
-    background-color: #f4f7fc;
+    background: linear-gradient(135deg, #052e16, #14532d, #166534);
 }
 
+/* Titre */
 .skills h2 {
-    color: #172554;
-    font-size: 32px;
-    margin-bottom: 40px;
+    color: #ffffff;
+    font-size: 35px;
+    margin-bottom: 45px;
 }
 
 /* Conteneur des compétences */
@@ -327,55 +31,75 @@ body {
 
 /* Cases des compétences */
 .skill-card {
-    width: 250px;
-    padding: 30px;
-    background-color: #ffffff;
-    border: 2px solid #2563eb;
+    width: 260px;
+    min-height: 180px;
+    padding: 30px 25px;
+    background: #ffffff;
+    border: 2px solid #22c55e;
     border-radius: 15px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
     text-align: center;
+    transition: all 0.3s ease;
 }
 
-/* Titres HTML, CSS, GitHub */
+/* Titres HTML, CSS et GitHub */
 .skill-card h3 {
-    color: #1d4ed8;
-    font-size: 24px;
-    margin-bottom: 15px;
+    color: #15803d;
+    font-size: 26px;
+    margin-bottom: 18px;
 }
 
 /* Descriptions */
 .skill-card p {
-    color: #333333;
+    color: #222222;
     font-size: 16px;
-    line-height: 1.6;
+    line-height: 1.7;
 }
 
-/* Centrer les cartes */
-.skills-container {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 30px;
-    flex-wrap: wrap;
+/* Effet lorsque la souris passe sur une case */
+.skill-card:hover {
+    transform: translateY(-10px);
+    border-color: #16a34a;
+    box-shadow: 0 12px 30px rgba(34, 197, 94, 0.3);
 }
 
-/* Cartes */
-.skill-card {
-    width: 250px;
-    padding: 30px;
-    background-color: white;
-    border-radius: 15px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
-    text-align: center;
-}
-/* Footer - Pied de page */
+/* =========================
+   FOOTER
+========================= */
+
 footer {
     text-align: center;
     padding: 25px;
-    background-color: #222;
+    background-color: #052e16;
     color: white;
 }
 
 footer p {
     margin: 10px 0;
 }
+
+/* =========================
+   RESPONSIVE COMPÉTENCES
+========================= */
+
+@media (max-width: 600px) {
+
+    .skills {
+        padding: 60px 15px;
+    }
+
+    .skills h2 {
+        font-size: 28px;
+    }
+
+    .skills-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .skill-card {
+        width: 100%;
+        max-width: 320px;
+    }
+}
+

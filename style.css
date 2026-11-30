@@ -348,6 +348,13 @@ body {
     font-size: 16px;
     line-height: 1.6;
 }
+
+/* Descriptions */
+.skill-card p {
+    color: #333333;
+    font-size: 16px;
+    line-height: 1.6;
+}
 /* Centrer les cartes */
 .skills-container {
     display: flex;

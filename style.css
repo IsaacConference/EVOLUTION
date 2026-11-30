@@ -307,12 +307,47 @@ body {
 .skills {
     text-align: center;
     padding: 80px 20px;
+    background-color: #f4f7fc;
 }
 
-/* Titre */
 .skills h2 {
-    margin-bottom: 40px;
+    color: #172554;
     font-size: 32px;
+    margin-bottom: 40px;
+}
+
+/* Conteneur des compétences */
+.skills-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* Cases des compétences */
+.skill-card {
+    width: 250px;
+    padding: 30px;
+    background-color: #ffffff;
+    border: 2px solid #2563eb;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* Titres HTML, CSS, GitHub */
+.skill-card h3 {
+    color: #1d4ed8;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+/* Descriptions */
+.skill-card p {
+    color: #333333;
+    font-size: 16px;
+    line-height: 1.6;
 }
 
 /* Centrer les cartes */

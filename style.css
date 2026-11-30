@@ -3,10 +3,8 @@
 ========================= */
 
 
-/* =========================
-   SECTION COMPÉTENCES
-========================= */
 
+/* Section compétences */
 .skills {
     text-align: center;
     padding: 80px 20px;
@@ -19,36 +17,51 @@
     margin-bottom: 40px;
 }
 
+/* Conteneur des compétences */
 .skills-container {
     display: flex;
     justify-content: center;
-    align-items: stretch;
+    align-items: center;
     gap: 30px;
     flex-wrap: wrap;
 }
 
+/* Cases des compétences */
 .skill-card {
     width: 250px;
     padding: 30px;
-    background-color: #ffffff;
+    background-color: white;
     border: 2px solid #22c55e;
     border-radius: 15px;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
     text-align: center;
 }
 
+/* Titres HTML, CSS, GitHub */
 .skill-card h3 {
     color: #15803d;
     font-size: 24px;
     margin-bottom: 15px;
 }
 
+/* Descriptions */
 .skill-card p {
     color: #333333;
     font-size: 16px;
     line-height: 1.6;
 }
 
+/* Footer - Pied de page */
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #222;
+    color: white;
+}
+
+footer p {
+    margin: 10px 0;
+}
 
 /* =========================
    FOOTER

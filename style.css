@@ -445,3 +445,41 @@ footer {
 footer p {
     margin: 10px 0;
 }      aide moi a remplace
+
+
+/* NAVIGATION VERTE */
+
+header {
+    background-color: #14532d;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.logo {
+    color: #22c55e;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #86efac;
+}
+
